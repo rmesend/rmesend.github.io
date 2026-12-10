@@ -135,7 +135,15 @@
       "icon": ""
     }
   ],
-  "publications": [],
+  "publications": [
+    {
+      "name": "El sitio arqueológico Alto del Cardal: el trazado de una ruta precolombina en las laderas del volcán Irazú (Costa Rica) y su contraste con un Sistema de Información Geográfica (SIG)",
+      "publisher": "Revista de Arqueología Americana, n.º 44, pp. 343–357",
+      "releaseDate": "2026-07-10",
+      "url": "https://doi.org/10.35424/rearam.i44.2396",
+      "summary": "Artículo en coautoría con Carolina Cavallini Morales."
+    }
+  ],
   "skills": [
     {
       "name": "SIG y teledetección",

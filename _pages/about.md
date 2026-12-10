@@ -23,6 +23,30 @@ Mi formación en Antropología y mi trabajo de posgrado en Geografía y Gerencia
 
 [Ver todos los proyectos]({{ '/projects/' | relative_url }}) · [Proyectos personales]({{ '/projects/#proyectos-personales' | relative_url }}) · [Consultar CV]({{ '/cv/' | relative_url }})
 
+<section class="card my-4" aria-labelledby="alto-del-cardal">
+  <div class="card-body">
+    <div class="row align-items-center">
+      <div class="col-4 col-sm-3">
+        <img
+          src="{{ '/assets/img/publication_preview/alto-del-cardal-rearam-44.webp' | relative_url }}"
+          alt="Portada de la Revista de Arqueología Americana, número 44, 2026"
+          width="140"
+          height="207"
+          loading="lazy"
+          class="img-fluid rounded"
+        >
+      </div>
+      <div class="col-8 col-sm-9">
+        <p class="small mb-1">Investigación destacada</p>
+        <h2 id="alto-del-cardal" class="h4 mb-2">Alto del Cardal y la ruta precolombina del Irazú</h2>
+        <p class="mb-2">Con Carolina Cavallini Morales. <em>Revista de Arqueología Americana</em>, n.º 44, 2026.</p>
+        <p class="mb-3">Contrastamos el trazado de un sendero precolombino entre las laderas del Irazú y el Caribe costarricense mediante documentos históricos, trabajo de campo y un modelo SIG de camino de menor costo.</p>
+        <a class="btn btn-sm btn-outline-primary m-0" href="https://doi.org/10.35424/rearam.i44.2396">Leer el artículo</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 ## Trabajo actual
 
 - [Cartografía agrícola con drones]({{ '/projects/cartografia-drones/' | relative_url }}) para actualizar la cartografía por lote.
