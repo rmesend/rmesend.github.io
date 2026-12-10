@@ -21,7 +21,7 @@ Soy Roger Mesén Delgado. Desde 2019 trabajo en Smart Farming en Fresh Del Monte
 
 Mi formación en Antropología y mi trabajo de posgrado en Geografía y Gerencia de Proyectos se reflejan en dos líneas de investigación: la geografía del cultivo de piña en Costa Rica y la adopción de tecnologías digitales en la agroindustria.
 
-[Ver proyectos]({{ '/projects/' | relative_url }}) · [Consultar CV]({{ '/cv/' | relative_url }})
+[Ver todos los proyectos]({{ '/projects/' | relative_url }}) · [Proyectos personales]({{ '/projects/#proyectos-personales' | relative_url }}) · [Consultar CV]({{ '/cv/' | relative_url }})
 
 ## Trabajo actual
 

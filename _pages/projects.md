@@ -2,10 +2,10 @@
 layout: page
 title: Proyectos
 permalink: /projects/
-description: Agricultura de precisión, investigación aplicada y código público.
+description: Proyectos personales, agricultura de precisión, investigación aplicada y código público.
 nav: true
 nav_order: 1
-display_categories: [Smart Farming, Investigación, Código y referencias]
+display_categories: [Proyectos personales, Smart Farming, Investigación, Código y referencias]
 ---
 
 <div class="projects">

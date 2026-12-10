@@ -10,6 +10,14 @@ groups:
       - name: rmesend/gee
         title: Google Earth Engine y Colab
         description: Cuadernos de exploración geoespacial.
+  - title: Proyectos personales
+    repos:
+      - name: rmesend/ANALISIS_ESPACIAL_POLITICO_CIUDADES
+        title: Redes urbanas de capitales latinoamericanas
+        description: Cuadernos de análisis de redes viales y acceso a equipamientos.
+      - name: rmesend/ICECortesdeLuz
+        title: Monitoreo de cortes eléctricos
+        description: Registro con Raspberry Pi, análisis exploratorio y documentación.
   - title: Repositorios de referencia
     repos:
       - name: rmesend/multispectral-pineapple-detection
