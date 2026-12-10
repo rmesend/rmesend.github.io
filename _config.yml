@@ -288,8 +288,8 @@ display_categories: ["external-services"] # these categories will be displayed o
 # -----------------------------------------------------------------------------
 
 scholar:
-  last_name: [Mesen Delgado]
-  first_name: [Roger]
+  last_name: [Mesen Delgado, Mesén Delgado]
+  first_name: [Roger, Róger]
 
   style: apa
   locale: en
