@@ -139,33 +139,15 @@
   "skills": [
     {
       "name": "SIG y teledetección",
-      "keywords": [
-        "ArcGIS Pro",
-        "QGIS",
-        "Google Earth Engine",
-        "GeoPandas",
-        "Rasterio"
-      ]
+      "keywords": ["ArcGIS Pro", "QGIS", "Google Earth Engine", "GeoPandas", "Rasterio"]
     },
     {
       "name": "Fotogrametría y captura de datos",
-      "keywords": [
-        "DJI",
-        "Pix4D",
-        "Survey123",
-        "Field Maps"
-      ]
+      "keywords": ["DJI", "Pix4D", "Survey123", "Field Maps"]
     },
     {
       "name": "Ciencia de datos y automatización",
-      "keywords": [
-        "Python",
-        "SQL",
-        "Oracle",
-        "pandas",
-        "scikit-learn",
-        "PyTorch"
-      ]
+      "keywords": ["Python", "SQL", "Oracle", "pandas", "scikit-learn", "PyTorch"]
     }
   ],
   "languages": [
@@ -181,11 +163,7 @@
   "interests": [
     {
       "name": "Agricultura de precisión",
-      "keywords": [
-        "Teledetección",
-        "Análisis climático",
-        "Gestión de proyectos tecnológicos"
-      ]
+      "keywords": ["Teledetección", "Análisis climático", "Gestión de proyectos tecnológicos"]
     }
   ],
   "references": [],
@@ -193,33 +171,25 @@
     {
       "name": "Cartografía agrícola con drones",
       "summary": "Fotogrametría para actualizar la cartografía agrícola y apoyar la planificación de campo.",
-      "highlights": [
-        "En operación"
-      ],
+      "highlights": ["En operación"],
       "url": "/projects/cartografia-drones/"
     },
     {
       "name": "Aptitud agroclimática de la piña en Costa Rica",
       "summary": "Tesis de Geografía sobre aptitud del cultivo y escenarios climáticos futuros.",
-      "highlights": [
-        "Análisis en revisión"
-      ],
+      "highlights": ["Análisis en revisión"],
       "url": "/projects/geografia-pina-costa-rica/"
     },
     {
       "name": "Revisión sistemática sobre adopción de IA en la agroindustria",
       "summary": "Flujo en Python para revisión sistemática, bibliometría y síntesis temática.",
-      "highlights": [
-        "Código disponible"
-      ],
+      "highlights": ["Código disponible"],
       "url": "/projects/revision-adopcion-ia/"
     },
     {
       "name": "Gestión de proyectos de Smart Farming",
       "summary": "Investigación aplicada para diseñar una metodología de gestión de proyectos en agricultura.",
-      "highlights": [
-        "Diagnóstico en desarrollo"
-      ],
+      "highlights": ["Diagnóstico en desarrollo"],
       "url": "/projects/madurez-smart-farming/"
     }
   ]
