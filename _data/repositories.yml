@@ -1,11 +1,23 @@
-github_users:
-  - rmesend
-  - rmesen
-
-repo_description_lines_max: 2
-
-github_repos:
-  - rmesend/ICECortesdeLuz
-  - rmesend/Analisys_Economy_CRC
-
-
+groups:
+  - title: Código y análisis
+    repos:
+      - name: rmesend/La-agricultura-inteligente-como-transformaci-n-organizacional
+        title: Revisión sistemática sobre adopción de IA
+        description: Flujo reproducible para PRISMA 2020, bibliometría y síntesis temática.
+      - name: rmesend/Analisys_Economy_CRC
+        title: Indicadores económicos de Costa Rica
+        description: Scripts y cuadernos de análisis por cantón y provincia.
+      - name: rmesend/gee
+        title: Google Earth Engine y Colab
+        description: Cuadernos de exploración geoespacial.
+  - title: Repositorios de referencia
+    repos:
+      - name: rmesend/multispectral-pineapple-detection
+        title: Detección multiespectral de piña
+        description: Fork del trabajo de Manfred González con EfficientDet.
+      - name: rmesend/pineapple_classification
+        title: Clasificación satelital de piña
+        description: Fork del estudio de Sage McGinley-Smith y Hannah Norman.
+      - name: rmesend/Survey123-tools
+        title: Survey123 Tools
+        description: Fork de las herramientas de Esri para automatizar flujos de Survey123.

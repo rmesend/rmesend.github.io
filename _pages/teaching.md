@@ -1,12 +1,20 @@
 ---
 layout: page
 permalink: /teaching/
-title: teaching
-description: Materials for courses you taught. Replace this text with your description.
+title: Recursos
+description: Materiales y referencias para aprender SIG, análisis de datos y agricultura de precisión.
 nav: true
 nav_order: 6
 ---
 
-For now, this page is assumed to be a static description of your courses. You can convert it to a collection similar to `_projects/` so that you can have a dedicated page for each course.
+## SIG y captura de datos
 
-Organize your courses by years, topics, or universities, however you like!
+- [Cuadernos de Google Earth Engine y Colab](https://github.com/rmesend/gee).
+- [Guías y tareas de Esri para Survey123](https://github.com/Esri/Survey123-tools).
+
+## Estadística y métodos de investigación
+
+- [Resumen de vectores y matrices]({{ '/blog/2025/Resumen-Completo-Vectores-Matrices/' | relative_url }}).
+- [Flujo bibliométrico reproducible para una revisión sistemática]({{ '/projects/revision-adopcion-ia/' | relative_url }}).
+
+[Ver reseñas y notas de lectura]({{ '/books/' | relative_url }}).

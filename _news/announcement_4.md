@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Iniciando la **Semana 2** del curso _Técnicas y Herramientas para la Gerencia de Proyectos_ (GP-0204) en el **Instituto Tecnológico de Costa Rica** 🎓. Aprendiendo gestión de proyectos con PMBoK®, MS Project® y análisis de redes.
+Formación en Técnicas y Herramientas para la Gerencia de Proyectos (GP-0204) del TEC, con énfasis en programación, seguimiento y análisis de redes.

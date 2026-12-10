@@ -1,96 +1,23 @@
-- title: Información General
-  type: map
-  contents:
-    - name: Nombre Completo
-      value: "Roger Mesén Delgado"
-    - name: Correo Electrónico
-      value: "mesendelgado@gmail.com"
-    - name: Idiomas
-      value: "Español (Nativo/Bilingüe), Inglés (Profesional)"
-
-- title: Educación
-  type: time_table
-  contents:
-    - title: Maestría en Geografía
-      institution: Universidad de Costa Rica (UCR), Costa Rica
-      year: 2018 - Actual
-      description:
-        - Investigación enfocada en geografía y sistemas de información geográfica (SIG).
-        - Actualmente en desarrollo de tesis.
-    - title: Certificación de Experto en Machine Learning
-      institution: PROMIDAT
-      year: 2022
-      description:
-        - Profundización en metodologías de aprendizaje automático.
-        - Implementación de modelos con librerías como Scikit-Learn y TensorFlow.
-    - title: Especialidad en Data Science
-      institution: Coding Dojo
-      year: Junio 2021 - Diciembre 2021
-      description:
-        - Diseño de flujos de trabajo para análisis de datos, ETL y visualización.
-        - Aplicación de librerías como Pandas, NumPy y Matplotlib.
-    - title: Bachiller en Antropología
-      institution: Universidad de Costa Rica (UCR), Costa Rica
-      year: 2008 - 2012
-      description:
-        - Estudio de metodologías de investigación social y cultural.
-    - title: Técnico en Programación Informática
-      institution: Colegio Técnico Profesional de Buenos Aires, Costa Rica
-      year: 2004 - 2006
-      description:
-        - Formación práctica en desarrollo de software.
-        - Bases de programación y estructuras de datos.
-
-- title: Experiencia
+- title: Experiencia profesional
   type: time_table
   contents:
     - title: Smart Farming Manager
       institution: Fresh Del Monte, Costa Rica
-      year: Octubre 2019 - Presente
+      year: 2019 – actualidad
       description:
-        - Gestión y análisis de datos agrícolas mediante GIS (ESRI Platform, ArcGIS Pro, Survey123) para mejorar decisiones en campo.
-        - Integración de observaciones satelitales, imágenes, datos de campo y flujos en tiempo real para impulsar eficiencia y sostenibilidad.
-        - Mantenimiento de Oracle DB y desarrollo de tableros interactivos con variables de suelo, riego, rendimiento, costos de producción, entre otros.
-        - Uso de técnicas de EDA y ADA con librerías como Pandas, NumPy y Scikit-Learn para análisis y modelado predictivo.
-    - title: GIS Specialist
-      institution: Geotecnologías S.A. - ESRI, San José, Costa Rica
-      year: Octubre 2017 - Octubre 2019
+        - Agricultura de precisión, cartografía con drones, datos de campo y análisis geoespacial.
+    - title: Especialista SIG
+      institution: Geotecnologías S.A. (Esri Costa Rica)
+      year: 2017 – 2019
       description:
-        - Creación y administración de bases de datos espaciales; diseño de mapas y gestión de ortofotografía.
-        - Soporte técnico en configuración de flujos de datos y distribución de información GIS.
-        - Análisis y resolución de problemas de sistema, cumpliendo con estándares de calidad y políticas GIS.
-        - Coordinación de proyectos complejos, incluido desarrollo de aplicaciones GIS y planes de trabajo.
-
-- title: Proyectos de Código Abierto
-  type: time_table
-  contents:
-    - title: (Sin proyectos registrados)
-      year: 
-      description: No se cuenta con proyectos Open Source documentados en la actualidad.
-
-- title: Certificaciones y Reconocimientos
-  type: time_table
-  contents:
-    - year: 2022
-      items:
-        - Foundations of Project Management (Google)
-        - ArcGIS Desktop Entry 19-001 (ESRI)
-
-- title: Intereses Académicos
-  type: nested_list
-  contents:
-    - title: Análisis y Ciencia de Datos
-      items:
-        - Exploración de datos (EDA/ADA)
-        - Modelado predictivo y machine learning
-    - title: Sistemas de Información Geográfica (SIG)
-      items:
-        - Desarrollo y administración de bases de datos espaciales
-        - Geovisualización y cartografía digital
-
-- title: Otros Intereses
+        - Consultoría SIG, cartografía y gestión de bases de datos espaciales.
+- title: Formación
   type: list
   contents:
-    - Desarrollo profesional continuo
-    - Optimización de flujos de trabajo y gestión de proyectos
-    - Exploración de nuevas tecnologías de análisis de datos
+    - Maestría Académica en Geografía, Universidad de Costa Rica. Investigación de tesis en curso.
+    - Maestría en Gerencia de Proyectos, Tecnológico de Costa Rica. Trabajo final en desarrollo.
+    - Bachillerato en Antropología, Universidad de Costa Rica.
+- title: Proyectos
+  type: list
+  contents:
+    - <a href="/projects/">Consultar el portafolio de proyectos</a>

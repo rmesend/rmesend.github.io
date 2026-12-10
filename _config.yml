@@ -7,15 +7,14 @@ first_name: Roger
 middle_name:
 last_name: Mesén Delgado
 contact_note: >
-  You can even add a little note about which of these is the best way to reach you.
-description: > # the ">" symbol means to ignore newlines until "footer_text:"
-    Científico de datos y analista geoespacial de Costa Rica. Superintendente en Fresh Del Monte Produce Inc., apasionado por la agricultura inteligente, GIS y ciencia de datos.
+  Consultas sobre SIG, agricultura de precisión e investigación aplicada.
+description: >
+  Portafolio de Roger Mesén Delgado sobre Smart Farming, ciencia de datos geoespaciales y agricultura de precisión en Costa Rica.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
-  Photos from <a href="https://unsplash.com" target="_blank">Unsplash</a>.
 keywords: roger mesen delgado, data science costa rica, geography, smart farming # add your own keywords or leave empty
-lang: en # the language of your site (for example: en, fr, cn, ru, etc.)
+lang: es
 icon: 🌎 # the emoji used as the favicon (alternatively, provide image name in /assets/img/)
 
 url: https://rmesend.github.io # the base hostname & protocol for your site
@@ -64,9 +63,9 @@ max_width: 930px
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
+serve_og_meta: true
 serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+og_image: assets/img/prof_pic.jpg
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
@@ -87,8 +86,8 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # Blog
 # -----------------------------------------------------------------------------
 
-blog_name: brainstorm # blog_name will be displayed in your blog page
-blog_description: a part of multiples ideas and different works
+blog_name: Blog
+blog_description: Notas de trabajo y artículos de Roger Mesén Delgado
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 
@@ -122,33 +121,7 @@ disqus_shortname: al-folio # put your disqus shortname
 # External sources.
 # If you have blog posts published on medium.com or other external sources,
 # you can display them in your blog by adding a link to the RSS feed.
-external_sources:
-  - name: medium.com
-    rss_url: https://medium.com/@rmesend/feed
-  - name: sobre el amor-Delfino
-    posts:
-      - url: https://delfino.cr/2020/12/sobre-el-amor-exe
-        published_date: 2020-12-30
-  - name: formas de homo-sacer - Semanario Universidad
-    posts:
-      - url: https://semanariouniversidad.com/opinion/formas-de-homo-sacer-en-costa-rica-el-extranjero/
-        published_date: 2018-05-05
-  - name: sociedad++ app para autodisciplina - semanario Universidad
-    posts:
-      - url: https://semanariouniversidad.com/opinion/sociedad-app-para-la-autodisciplina/
-        published_date: 2019-01-22
-  - name: ¿Futuros protagonista de Mad Max? - semanario Universidad
-    posts:
-      - url: https://semanariouniversidad.com/opinion/futuros-protagonista-mad-max/
-        published_date: 2017-09-05
-  - name: Credly Case Study - Roger Mesén-Delgado
-    posts:
-      - url: https://learn.credly.com/case-study/heres-how-esri-saw-huge-success-with-their-digital-credentialing-program
-        published_date: 2024-09-05
-  - name: 2024 Costa Rican AeroPress National Round - aeroprecipe
-    posts:
-      - url: https://aeroprecipe.com/recipes/2024-costa-rican-aeropress-national-round
-        published_date: 2024-06-05
+external_sources: []
 
 # -----------------------------------------------------------------------------
 # Newsletter
@@ -241,7 +214,6 @@ exclude:
   - _posts/2024-04-28-post-citation.md
   - _posts/2024-04-29-typograms.md
   - _posts/2024-05-01-tabs.md
-  - _posts/2024-12-04-photo-gallery.md
   - _books/the_godfather.md
   - vendor
 keep_files:
