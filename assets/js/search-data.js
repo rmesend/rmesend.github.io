@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-proyectos",
           title: "Proyectos",
-          description: "Agricultura de precisión, investigación aplicada y código público.",
+          description: "Proyectos personales, agricultura de precisión, investigación aplicada y código público.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
@@ -101,6 +101,11 @@ ninja.data = [{
           description: "Fotogrametría para actualizar la cartografía agrícola y apoyar la planificación de campo.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/cartografia-drones/";
+            },},{id: "projects-clasificación-satelital-de-piña-en-costa-rica-y-nicaragua",
+          title: 'Clasificación satelital de piña en Costa Rica y Nicaragua',
+          description: "Evaluación de un modelo para identificar plantaciones de piña en dos contextos geográficos.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/clasificacion-pina-centroamerica/";
             },},{id: "projects-clasificación-satelital-de-plantaciones-de-piña",
           title: 'Clasificación satelital de plantaciones de piña',
           description: "Cartografía satelital de plantaciones costarricenses entre 2020 y 2023.",
@@ -141,16 +146,31 @@ ninja.data = [{
           description: "Análisis de los factores asociados con la disponibilidad de material de siembra.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/material-siembra-pina/";
+            },},{id: "projects-monitoreo-de-cortes-eléctricos-en-buenos-aires",
+          title: 'Monitoreo de cortes eléctricos en Buenos Aires',
+          description: "Registro y análisis de interrupciones del servicio eléctrico en Buenos Aires, Puntarenas.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/monitoreo-cortes-electricos/";
             },},{id: "projects-monitoreo-de-floración-prematura-en-piña",
           title: 'Monitoreo de floración prematura en piña',
           description: "Diseño de un monitoreo multitemporal con imágenes de dron.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/monitoreo-floracion-pina/";
+            },},{id: "projects-portafolio-profesional-y-documentación-técnica",
+          title: 'Portafolio profesional y documentación técnica',
+          description: "Sitio personal para documentar proyectos, investigación y recursos técnicos.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/portafolio-profesional/";
             },},{id: "projects-escenarios-de-producción-de-piña",
           title: 'Escenarios de producción de piña',
           description: "Proyecciones de producción a partir de área, rendimiento y condiciones climáticas.",
           section: "Projects",handler: () => {
               window.location.href = "/projects/pronostico-produccion-pina/";
+            },},{id: "projects-redes-urbanas-de-capitales-latinoamericanas",
+          title: 'Redes urbanas de capitales latinoamericanas',
+          description: "Comparación de la estructura vial y el acceso a equipamientos en capitales de América Latina.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/redes-urbanas-capitales/";
             },},{id: "projects-revisión-sistemática-sobre-adopción-de-ia-en-la-agroindustria",
           title: 'Revisión sistemática sobre adopción de IA en la agroindustria',
           description: "Flujo en Python para revisión sistemática, bibliometría y síntesis temática.",
