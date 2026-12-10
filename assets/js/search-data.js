@@ -3,76 +3,62 @@ const ninja = document.querySelector('ninja-keys');
 
 // add the home and posts menu items
 ninja.data = [{
-    id: "nav-about",
-    title: "about",
+    id: "nav-inicio",
+    title: "Inicio",
     section: "Navigation",
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-blog",
-          title: "blog",
-          description: "",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/blog/";
-          },
-        },{id: "nav-publications",
-          title: "publications",
-          description: "publications by categories in reversed chronological order. Part of my work.",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/publications/";
-          },
-        },{id: "nav-projects",
-          title: "projects",
-          description: "A growing collection of your cool projects.",
+  },{id: "nav-proyectos",
+          title: "Proyectos",
+          description: "Agricultura de precisión, investigación aplicada y código público.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
           },
-        },{id: "nav-repositories",
-          title: "repositories",
-          description: "Edit the `_data/repositories.yml` and change the `github_users` and `github_repos` lists to include your own GitHub profile and repositories.",
+        },{id: "nav-investigación",
+          title: "Investigación",
+          description: "Publicaciones, revisiones y trabajos en preparación.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/publications/";
+          },
+        },{id: "nav-blog",
+          title: "Blog",
+          description: "Notas de trabajo, materiales de estudio y artículos.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/blog/";
+          },
+        },{id: "nav-repositorios",
+          title: "Repositorios",
+          description: "Código de investigación, cuadernos de análisis y referencias técnicas.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/repositories/";
           },
         },{id: "nav-cv",
-          title: "cv",
-          description: "RESUME RMD",
+          title: "CV",
+          description: "Experiencia profesional, formación y proyectos de Roger Mesén Delgado.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "nav-teaching",
-          title: "teaching",
-          description: "Materials for courses you taught. Replace this text with your description.",
+        },{id: "nav-recursos",
+          title: "Recursos",
+          description: "Materiales y referencias para aprender SIG, análisis de datos y agricultura de precisión.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/teaching/";
           },
-        },{id: "nav-people",
-          title: "people",
-          description: "members of the lab or group",
+        },{id: "nav-contacto",
+          title: "Contacto",
+          description: "Roger Mesén Delgado · Costa Rica",
           section: "Navigation",
           handler: () => {
             window.location.href = "/people/";
           },
-        },{id: "dropdown-bookshelf",
-              title: "bookshelf",
-              description: "",
-              section: "Dropdown",
-              handler: () => {
-                window.location.href = "/books/";
-              },
-            },{id: "dropdown-blog",
-              title: "blog",
-              description: "",
-              section: "Dropdown",
-              handler: () => {
-                window.location.href = "/blog/";
-              },
-            },{id: "post-resumen-completo-vectores-y-matrices",
+        },{id: "post-resumen-completo-vectores-y-matrices",
       
         title: "Resumen Completo Vectores y Matrices",
       
@@ -81,72 +67,6 @@ ninja.data = [{
       handler: () => {
         
           window.location.href = "/blog/2025/Resumen-Completo-Vectores-Matrices/";
-        
-      },
-    },{id: "post-here-39-s-how-esri-saw-huge-success-with-their-digital-credentialing-program",
-      
-        title: 'Here&#39;s How Esri Saw Huge Success with their Digital Credentialing Program <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-      
-      description: "Esri saw incredible results after issuing digital credentials. Here’s why you should read the full case study.",
-      section: "Posts",
-      handler: () => {
-        
-          window.open("https://learn.credly.com/case-study/heres-how-esri-saw-huge-success-with-their-digital-credentialing-program", "_blank");
-        
-      },
-    },{id: "post-2024-costa-rican-aeropress-national-round-an-aeropress-recipe-by-roger-mesen",
-      
-        title: '2024 Costa Rican AeroPress National Round - an AeroPress recipe by Roger Mesen... <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-      
-      description: "A recipe with precise control of extraction from the 2024 WAC.",
-      section: "Posts",
-      handler: () => {
-        
-          window.open("https://aeroprecipe.com/recipes/2024-costa-rican-aeropress-national-round", "_blank");
-        
-      },
-    },{id: "post-qué-es-la-aplicación-focalizada-con-dosis-variable-en-agricultura-y-por-qué-es-importante",
-      
-        title: '¿Qué es la aplicación focalizada con dosis variable en agricultura y por qué... <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-      
-      description: "",
-      section: "Posts",
-      handler: () => {
-        
-          window.open("https://medium.com/@rmesend/qu%C3%A9-es-la-aplicaci%C3%B3n-focalizada-con-dosis-variable-en-agricultura-y-por-qu%C3%A9-es-importante-8b92d54a24ed?source=rss-ca3ec824f7d9------2", "_blank");
-        
-      },
-    },{id: "post-máquinas-de-soporte-vectorial-introducción",
-      
-        title: 'Máquinas de Soporte Vectorial: Introducción <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-      
-      description: "",
-      section: "Posts",
-      handler: () => {
-        
-          window.open("https://medium.com/@rmesend/m%C3%A1quinas-de-soporte-vectorial-introducci%C3%B3n-6fd908563a4?source=rss-ca3ec824f7d9------2", "_blank");
-        
-      },
-    },{id: "post-sar-una-introducción",
-      
-        title: 'SAR — Una Introducción <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-      
-      description: "",
-      section: "Posts",
-      handler: () => {
-        
-          window.open("https://medium.com/@rmesend/sar-una-introducci%C3%B3n-d7f29cb9edc6?source=rss-ca3ec824f7d9------2", "_blank");
-        
-      },
-    },{id: "post-sobre-el-amor-exe",
-      
-        title: 'Sobre el Amor.exe <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-      
-      description: "Cuanto menos nos convenga nos impulsa más el deseo de lo inconveniente. Así es el amor, algo nos lleva.",
-      section: "Posts",
-      handler: () => {
-        
-          window.open("https://delfino.cr/2020/12/sobre-el-amor-exe", "_blank");
         
       },
     },{id: "post-reunion-de-usuarios-esri-geotecnologías-roger-mesen-fresh-del-monte",
@@ -160,103 +80,87 @@ ninja.data = [{
           window.location.href = "/blog/2020/SmartFarming/";
         
       },
-    },{id: "post-just-a-moment",
-      
-        title: 'Just a moment... <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-      
-      description: "",
-      section: "Posts",
-      handler: () => {
-        
-          window.open("https://semanariouniversidad.com/opinion/sociedad-app-para-la-autodisciplina/", "_blank");
-        
-      },
-    },{id: "post-just-a-moment",
-      
-        title: 'Just a moment... <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-      
-      description: "",
-      section: "Posts",
-      handler: () => {
-        
-          window.open("https://semanariouniversidad.com/opinion/formas-de-homo-sacer-en-costa-rica-el-extranjero/", "_blank");
-        
-      },
-    },{id: "post-just-a-moment",
-      
-        title: 'Just a moment... <svg width="1.2rem" height="1.2rem" top=".5rem" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><path d="M17 13.5v6H5v-12h6m3-3h6v6m0-6-9 9" class="icon_svg-stroke" stroke="#999" stroke-width="1.5" fill="none" fill-rule="evenodd" stroke-linecap="round" stroke-linejoin="round"></path></svg>',
-      
-      description: "",
-      section: "Posts",
-      handler: () => {
-        
-          window.open("https://semanariouniversidad.com/opinion/futuros-protagonista-mad-max/", "_blank");
-        
-      },
     },{id: "books-tecnofeudalismo-el-sigiloso-sucesor-del-capitalismo",
-          title: 'Tecnofeudalismo El sigiloso sucesor del capitalismo',
+          title: 'Tecnofeudalismo: el sigiloso sucesor del capitalismo',
           description: "",
           section: "Books",handler: () => {
               window.location.href = "/books/Tecno-Feudalismo/";
-            },},{id: "news-a-simple-inline-announcement",
-          title: 'A simple inline announcement.',
+            },},{id: "news-formación-en-técnicas-y-herramientas-para-la-gerencia-de-proyectos-gp-0204-del-tec-con-énfasis-en-programación-seguimiento-y-análisis-de-redes",
+          title: 'Formación en Técnicas y Herramientas para la Gerencia de Proyectos (GP-0204) del TEC,...',
           description: "",
-          section: "News",},{id: "news-a-long-announcement-with-details",
-          title: 'A long announcement with details',
+          section: "News",},{id: "news-actualicé-el-portafolio-con-fichas-y-estados-de-proyectos-y-avances-de-investigación",
+          title: 'Actualicé el portafolio con fichas y estados de proyectos y avances de investigación....',
           description: "",
-          section: "News",handler: () => {
-              window.location.href = "/news/announcement_2/";
-            },},{id: "news-first-post-jajaja-sparkles-smile-smile",
-          title: 'First post jajaja! :sparkles: :smile: :smile:',
-          description: "",
-          section: "News",},{id: "news-iniciando-la-semana-2-del-curso-técnicas-y-herramientas-para-la-gerencia-de-proyectos-gp-0204-en-el-instituto-tecnológico-de-costa-rica-aprendiendo-gestión-de-proyectos-con-pmbok-ms-project-y-análisis-de-redes",
-          title: 'Iniciando la Semana 2 del curso Técnicas y Herramientas para la Gerencia de...',
-          description: "",
-          section: "News",},{id: "projects-project-1",
-          title: 'project 1',
-          description: "with background image",
+          section: "News",},{id: "projects-aptitud-territorial-para-el-cultivo-de-piña-en-brasil",
+          title: 'Aptitud territorial para el cultivo de piña en Brasil',
+          description: "Evaluación multicriterio en el corredor Salvador–João Pessoa.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/1_project/";
-            },},{id: "projects-project-2",
-          title: 'project 2',
-          description: "a project with a background image and giscus comments",
+              window.location.href = "/projects/aptitud-pina-brasil/";
+            },},{id: "projects-cartografía-agrícola-con-drones",
+          title: 'Cartografía agrícola con drones',
+          description: "Fotogrametría para actualizar la cartografía agrícola y apoyar la planificación de campo.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/2_project/";
-            },},{id: "projects-project-3-with-very-long-name",
-          title: 'project 3 with very long name',
-          description: "a project that redirects to another website",
+              window.location.href = "/projects/cartografia-drones/";
+            },},{id: "projects-clasificación-satelital-de-plantaciones-de-piña",
+          title: 'Clasificación satelital de plantaciones de piña',
+          description: "Cartografía satelital de plantaciones costarricenses entre 2020 y 2023.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/3_project/";
-            },},{id: "projects-project-4",
-          title: 'project 4',
-          description: "another without an image",
+              window.location.href = "/projects/clasificacion-satelital-pina/";
+            },},{id: "projects-clima-y-calidad-de-la-piña",
+          title: 'Clima y calidad de la piña',
+          description: "Análisis de señales meteorológicas asociadas con la translucidez de la fruta.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/4_project/";
-            },},{id: "projects-project-5",
-          title: 'project 5',
-          description: "a project with a background image",
+              window.location.href = "/projects/clima-calidad-pina/";
+            },},{id: "projects-integración-de-datos-agrícolas",
+          title: 'Integración de datos agrícolas',
+          description: "Captura en campo e integración de observaciones meteorológicas para análisis y seguimiento.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/5_project/";
-            },},{id: "projects-project-6",
-          title: 'project 6',
-          description: "a project with no image",
+              window.location.href = "/projects/datos-agricolas/";
+            },},{id: "projects-detección-multiespectral-de-piña",
+          title: 'Detección multiespectral de piña',
+          description: "Flujo de referencia para detectar y contar frutos en imágenes de dron.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/6_project/";
-            },},{id: "projects-project-7",
-          title: 'project 7',
-          description: "with background image",
+              window.location.href = "/projects/deteccion-multiespectral-pina/";
+            },},{id: "projects-indicadores-económicos-de-costa-rica",
+          title: 'Indicadores económicos de Costa Rica',
+          description: "Exploración de datos económicos por cantón y provincia.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/7_project/";
-            },},{id: "projects-project-8",
-          title: 'project 8',
-          description: "an other project with a background image and giscus comments",
+              window.location.href = "/projects/economia-territorial-cr/";
+            },},{id: "projects-aptitud-agroclimática-de-la-piña-en-costa-rica",
+          title: 'Aptitud agroclimática de la piña en Costa Rica',
+          description: "Tesis de Geografía sobre aptitud del cultivo y escenarios climáticos futuros.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/8_project/";
-            },},{id: "projects-project-9",
-          title: 'project 9',
-          description: "another project with an image 🎉",
+              window.location.href = "/projects/geografia-pina-costa-rica/";
+            },},{id: "projects-gestión-de-proyectos-de-smart-farming",
+          title: 'Gestión de proyectos de Smart Farming',
+          description: "Investigación aplicada para diseñar una metodología de gestión de proyectos en agricultura.",
           section: "Projects",handler: () => {
-              window.location.href = "/projects/9_project/";
+              window.location.href = "/projects/madurez-smart-farming/";
+            },},{id: "projects-producción-de-material-de-siembra-en-piña",
+          title: 'Producción de material de siembra en piña',
+          description: "Análisis de los factores asociados con la disponibilidad de material de siembra.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/material-siembra-pina/";
+            },},{id: "projects-monitoreo-de-floración-prematura-en-piña",
+          title: 'Monitoreo de floración prematura en piña',
+          description: "Diseño de un monitoreo multitemporal con imágenes de dron.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/monitoreo-floracion-pina/";
+            },},{id: "projects-escenarios-de-producción-de-piña",
+          title: 'Escenarios de producción de piña',
+          description: "Proyecciones de producción a partir de área, rendimiento y condiciones climáticas.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/pronostico-produccion-pina/";
+            },},{id: "projects-revisión-sistemática-sobre-adopción-de-ia-en-la-agroindustria",
+          title: 'Revisión sistemática sobre adopción de IA en la agroindustria',
+          description: "Flujo en Python para revisión sistemática, bibliometría y síntesis temática.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/revision-adopcion-ia/";
+            },},{id: "projects-trazabilidad-de-cajones-con-rfid",
+          title: 'Trazabilidad de cajones con RFID',
+          description: "Evaluación de lectura RFID durante el pesaje en empacadora.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/trazabilidad-rfid/";
             },},{
         id: 'social-email',
         title: 'email',
@@ -269,7 +173,7 @@ ninja.data = [{
         title: 'GitHub',
         section: 'Socials',
         handler: () => {
-          window.open("https://github.com/rmesend# your GitHub user name", "_blank");
+          window.open("https://github.com/rmesend", "_blank");
         },
       },{
         id: 'social-linkedin',
