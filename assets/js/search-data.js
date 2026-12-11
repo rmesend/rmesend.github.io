@@ -11,7 +11,7 @@ ninja.data = [{
     },
   },{id: "nav-proyectos",
           title: "Proyectos",
-          description: "Proyectos personales, agricultura de precisión, investigación aplicada y código público.",
+          description: "Explora proyectos de Smart Farming, investigación aplicada, proyectos personales y código público.",
           section: "Navigation",
           handler: () => {
             window.location.href = "/projects/";
