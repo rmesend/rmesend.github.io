@@ -1,0 +1,65 @@
+{% assign categories = 'Proyectos personales|Smart Farming|Investigación|Código y referencias' | split: '|' %}
+{% assign statuses = site.projects | map: 'status' | compact | uniq | sort_natural %}
+<section class="portfolio-directory" aria-labelledby="catalogo" data-portfolio-directory>
+  <header class="portfolio-directory-header">
+    <div>
+      {% if include.page_title %}
+        <h1 id="catalogo">Proyectos</h1>
+      {% else %}
+        <h2 id="catalogo">Proyectos</h2>
+      {% endif %}
+      <p>Explora las fichas por área o estado de avance.</p>
+    </div>
+    <p class="portfolio-count" data-project-count aria-live="polite" aria-atomic="true">{{ site.projects | size }} proyectos</p>
+  </header>
+
+  <div class="portfolio-directory-grid">
+    <form class="portfolio-filters" data-project-filters hidden>
+      <h3>Filtrar proyectos</h3>
+      <label for="portfolio-query">Buscar</label>
+      <input id="portfolio-query" name="query" type="search" placeholder="Nombre o tema">
+      <label for="portfolio-category">Área</label>
+      <select id="portfolio-category" name="category">
+        <option value="">Todas las áreas</option>
+        {% for category in categories %}
+          <option value="{{ category | escape }}">{{ category | escape }}</option>
+        {% endfor %}
+      </select>
+      <label for="portfolio-status">Estado</label>
+      <select id="portfolio-status" name="status">
+        <option value="">Todos los estados</option>
+        {% for status in statuses %}
+          <option value="{{ status | escape }}">{{ status | escape }}</option>
+        {% endfor %}
+      </select>
+      <button type="reset">Limpiar filtros</button>
+    </form>
+
+    <div class="portfolio-results">
+      {% for category in categories %}
+        {% assign projects = site.projects | where: 'category', category | sort: 'importance' %}
+        {% if projects.size > 0 %}
+          <section class="portfolio-group" data-project-group aria-labelledby="{{ category | slugify }}">
+            <h3 id="{{ category | slugify }}">{{ category | escape }}</h3>
+            <ul class="portfolio-project-list">
+              {% for project in projects %}
+                <li class="portfolio-project" data-project data-category="{{ category | escape }}" data-status="{{ project.status | escape }}">
+                  <p class="portfolio-status">{{ project.status | escape }}</p>
+                  <h4>
+                    <a href="{{ project.url | relative_url }}">
+                      {{- project.title | escape }}
+                      <span aria-hidden="true">↗︎</span></a
+                    >
+                  </h4>
+                  <p>{{ project.description | escape }}</p>
+                </li>
+              {% endfor %}
+            </ul>
+          </section>
+        {% endif %}
+      {% endfor %}
+      <p class="portfolio-empty" data-project-empty hidden>No hay proyectos que coincidan con los filtros.</p>
+    </div>
+  </div>
+</section>
+<script src="{{ '/assets/js/portfolio-directory.js' | relative_url | bust_file_cache }}" defer></script>
