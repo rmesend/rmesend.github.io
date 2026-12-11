@@ -53,13 +53,31 @@ html[data-theme="dark"] {
   color: var(--portfolio-accent);
 }
 
-body.portfolio-page {
+.editorial-site {
+  --global-bg-color: var(--portfolio-paper);
+  --global-text-color: var(--portfolio-ink);
+  --global-text-color-light: var(--portfolio-muted);
+  --global-card-bg-color: var(--portfolio-surface);
+  --global-theme-color: var(--portfolio-accent);
+  --global-hover-color: var(--portfolio-accent);
+  --global-hover-text-color: var(--portfolio-surface);
+  --global-divider-color: var(--portfolio-line);
   background: var(--portfolio-paper);
+  color: var(--portfolio-ink);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
   padding-bottom: 0;
 }
 
-body.portfolio-page.fixed-top-nav {
+body.editorial-site.fixed-top-nav {
   padding-top: 64px;
+}
+
+.editorial-main {
+  flex: 1 0 auto;
+  max-width: 970px;
+  padding: clamp(1.5rem, 3.5vw, 3.2rem) clamp(1rem, 3vw, 2rem) 0;
 }
 
 .portfolio-container {
@@ -88,7 +106,7 @@ body.portfolio-page.fixed-top-nav {
 .portfolio-hero {
   display: grid;
   grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
-  gap: clamp(1.5rem, 4vw, 4rem);
+  gap: clamp(1.5rem, 3.5vw, 3rem);
   align-items: stretch;
 }
 
@@ -112,7 +130,7 @@ body.portfolio-page.fixed-top-nav {
 
 .portfolio-intro h1 {
   margin: 0 0 1.1rem;
-  font: 400 clamp(3.3rem, 6.5vw, 7rem)/0.88 var(--portfolio-serif);
+  font: 400 clamp(3.1rem, 5.6vw, 6rem)/0.88 var(--portfolio-serif);
   letter-spacing: -0.075em;
 }
 
@@ -231,49 +249,45 @@ body.portfolio-page.fixed-top-nav {
 .portfolio-cover {
   display: block;
   width: 100%;
-  max-width: 235px;
+  max-width: 195px;
   height: auto;
   justify-self: end;
   border: 1px solid var(--portfolio-line);
-  box-shadow: 0.55rem 0.55rem 0 rgba(38, 57, 34, 0.13);
 }
 
 .portfolio-routes {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  margin: clamp(1.7rem, 4vw, 3.5rem) 0;
-  background: var(--portfolio-band);
+  margin: clamp(1.5rem, 3vw, 2.5rem) 0;
+  border-block: 1px solid var(--portfolio-line);
 }
 
 .portfolio-routes a {
   display: grid;
   grid-template-columns: 1fr auto;
-  align-content: center;
   gap: 0.3rem 0.75rem;
-  min-height: 102px;
-  padding: 0.95rem clamp(1rem, 2.4vw, 1.65rem);
-  color: var(--portfolio-band-text);
+  padding: 0.9rem clamp(0.75rem, 2vw, 1.35rem);
+  color: var(--portfolio-ink);
 }
 
 .portfolio-routes a + a {
-  border-inline-start: 1px solid rgba(255, 255, 255, 0.22);
+  border-inline-start: 1px solid var(--portfolio-line);
 }
 
 .portfolio-routes a:hover,
 .portfolio-routes a:focus-visible {
-  background: rgba(255, 255, 255, 0.08);
-  color: var(--portfolio-band-text);
+  color: var(--portfolio-accent);
+  background: var(--portfolio-surface);
   text-decoration: none;
 }
 
 .portfolio-routes strong {
-  font-family: var(--portfolio-serif);
-  font-size: clamp(1.15rem, 2vw, 1.55rem);
-  font-weight: 400;
+  font: 400 clamp(1.13rem, 1.8vw, 1.4rem)/1.2 var(--portfolio-serif);
 }
 
 .portfolio-routes span:not(.portfolio-route-arrow) {
   grid-row: 2;
+  color: var(--portfolio-muted);
   font-size: 0.82rem;
 }
 
@@ -281,6 +295,7 @@ body.portfolio-page.fixed-top-nav {
   grid-column: 2;
   grid-row: 1 / span 2;
   align-self: center;
+  color: var(--portfolio-accent);
 }
 
 .portfolio-directory-header {
@@ -437,22 +452,125 @@ body.portfolio-page.fixed-top-nav {
   font-size: clamp(1.7rem, 3vw, 3rem);
 }
 
-.portfolio :is(a, input, select, button):focus-visible {
-  outline: 2px solid var(--portfolio-accent);
-  outline-offset: 4px;
+.editorial-main .post-header {
+  border-bottom: 1px solid var(--portfolio-line);
+  margin: 0 0 1.6rem;
+  padding-bottom: 1.15rem;
 }
 
-body.portfolio-page footer.fixed-bottom {
-  position: static;
-  margin-top: 2rem;
+.editorial-main .post-title {
+  font: 400 clamp(2.35rem, 5vw, 4.2rem)/1.05 var(--portfolio-serif);
+  letter-spacing: -0.045em;
+  overflow-wrap: anywhere;
+}
+
+.editorial-main :is(article h2, article h3, .cv .card-title) {
+  font-family: var(--portfolio-serif);
+  font-weight: 400;
+  line-height: 1.25;
+}
+
+.editorial-main :is(.post-description, .post-meta, .post-tags) {
   color: var(--portfolio-muted);
-  background: var(--portfolio-surface);
+  margin-bottom: 0.45rem;
+}
+
+.editorial-main article {
+  line-height: 1.6;
+}
+
+.editorial-main article a:not(.btn),
+.editorial-main .bibliography a:not(.btn) {
+  text-underline-offset: 0.2em;
+}
+
+.editorial-list {
+  list-style: none;
+  margin: 0 0 1.5rem;
+  padding: 0;
+}
+
+.editorial-list li {
   border-top: 1px solid var(--portfolio-line);
+  padding: 0.65rem 0;
 }
 
-body.portfolio-page footer.fixed-bottom .container,
-body.portfolio-page footer.fixed-bottom a {
+.editorial-list p {
   color: var(--portfolio-muted);
+  margin: 0.2rem 0 0;
+}
+
+.editorial-list time {
+  color: var(--portfolio-muted);
+  font: 400 0.73rem/1.5 var(--portfolio-mono);
+  margin-inline-start: 0.55rem;
+  white-space: nowrap;
+}
+
+.editorial-main .cv > .card {
+  background: transparent;
+  border: 0;
+  border-top: 1px solid var(--portfolio-line);
+  border-radius: 0;
+  box-shadow: none;
+  padding-inline: 0 !important;
+}
+
+.editorial-main .cv .list-group-item {
+  background: transparent;
+}
+
+.editorial-main .cv .badge {
+  box-shadow: none;
+}
+
+.editorial-main .publications .bibliography > li {
+  border-bottom: 1px solid var(--portfolio-line);
+  padding-bottom: 1rem;
+}
+
+.editorial-main .publications .bibliography .title {
+  font-family: var(--portfolio-serif);
+  font-size: 1.16rem;
+}
+
+.editorial-main .publications .bibliography .links .btn {
+  box-shadow: none;
+  border-radius: 0;
+}
+
+.editorial-site :is(a, button, input, select):focus-visible {
+  outline: 2px solid var(--portfolio-accent);
+  outline-offset: 3px;
+}
+
+.editorial-footer {
+  border-top: 1px solid var(--portfolio-line);
+  color: var(--portfolio-muted);
+  margin-top: 3rem;
+  font: 400 0.78rem/1.5 var(--portfolio-mono);
+}
+
+.editorial-footer > .container {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1rem;
+  justify-content: space-between;
+  padding-block: 1rem;
+}
+
+.editorial-footer p {
+  margin: 0;
+}
+
+.editorial-footer nav {
+  display: flex;
+  gap: 1rem;
+}
+
+.editorial-footer a {
+  color: var(--portfolio-accent);
 }
 
 @media (max-width: 980px) {
@@ -476,7 +594,7 @@ body.portfolio-page footer.fixed-bottom a {
 
   .portfolio-routes a + a {
     border-inline-start: 0;
-    border-top: 1px solid rgba(255, 255, 255, 0.22);
+    border-top: 1px solid var(--portfolio-line);
   }
 
   .portfolio-directory-grid:has(.portfolio-filters:not([hidden])),

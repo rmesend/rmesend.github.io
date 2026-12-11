@@ -9,9 +9,14 @@ nav_order: 3
 
 ## Notas en este sitio
 
-{% for post in site.posts %}
-- [{{ post.title }}]({{ post.url | relative_url }}) · {{ post.date | date: "%d/%m/%Y" }}
-{% endfor %}
+<ul class="editorial-list">
+  {% for post in site.posts %}
+    <li>
+      <a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a>
+      <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: '%d/%m/%Y' }}</time>
+    </li>
+  {% endfor %}
+</ul>
 
 ## Artículos en otros medios
 
