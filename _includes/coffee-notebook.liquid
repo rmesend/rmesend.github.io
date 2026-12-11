@@ -1,0 +1,97 @@
+<style>
+  {% include coffee-notebook.css %}
+</style>
+<section class="coffee" data-coffee>
+  <header class="coffee-heading">
+    <h1>Cuaderno de café</h1>
+    <p>Una taza a la vez.</p>
+    {% if include.offline %}<button class="coffee-solid" type="button" data-join>Join</button>{% endif %}
+  </header>
+  {% unless include.offline %}
+    <div class="coffee-featured">
+      <div class="coffee-banners" data-banners>
+        <button type="button" data-pick="Diario"><span><strong>Café de todos los días</strong> Recetas sencillas para tu primera taza.</span><span class="coffee-art coffee-art-cup" aria-hidden="true"></span></button>
+        <button type="button" data-pick="Experimental"><span><strong>Un pequeño experimento</strong> Cambia una cosa y prueba qué pasa.</span><span class="coffee-art coffee-art-kettle" aria-hidden="true"></span></button>
+        <button type="button" data-pick="En frío"><span><strong>Con mucho hielo</strong> Ideas para cuando el día pide algo fresco.</span><span class="coffee-art coffee-art-filter" aria-hidden="true"></span></button>
+      </div>
+      <button class="coffee-next coffee-solid" type="button" aria-label="Ver el siguiente banner" data-next>›</button>
+    </div>
+  {% endunless %}
+  <div class="coffee-body">
+    <aside class="coffee-sidebar" aria-label="Filtros de recetas">
+      <form data-filters>
+        <h2>Filtrar recetas</h2>
+        <label class="coffee-switch"><span>Solo mis votos</span><input type="checkbox" name="mine" role="switch"></label>
+        {% assign facets = 'Categoría:category|Orientación:orientation|Tipo de filtro:filter' | split: '|' %}
+        {% for facet in facets %}
+          {% assign parts = facet | split: ':' %}
+          {% assign values = site.data.coffee | map: parts[1] | uniq %}
+          <fieldset>
+            <legend>{{ parts[0] }}</legend>
+            <label><input type="radio" name="{{ parts[1] }}" value="" checked> Todas</label>
+            {% for value in values %}
+              <label><input type="radio" name="{{ parts[1] }}" value="{{ value | escape }}"> {{ value | escape }}</label>
+            {% endfor %}
+          </fieldset>
+        {% endfor %}
+        <button type="reset">Limpiar</button>
+      </form>
+    </aside>
+    <div class="coffee-results">
+      <div class="coffee-toolbar">
+        <p aria-live="polite" data-count>{{ site.data.coffee.size }} recetas</p>
+        <label>Ordenar
+          <select name="order" data-order>
+            <option value="votes">Más votos</option>
+            <option value="name">Nombre A–Z</option>
+          </select>
+        </label>
+      </div>
+      <div class="coffee-grid" data-grid>
+        {% assign recipes = site.data.coffee | sort: 'votes' | reverse %}
+        {% for recipe in recipes %}
+          <article class="coffee-recipe" data-recipe data-id="{{ recipe.id }}" data-category="{{ recipe.category }}" data-orientation="{{ recipe.orientation }}" data-filter="{{ recipe.filter }}" data-votes="{{ recipe.votes }}" data-title="{{ recipe.title }}">
+            <div class="coffee-meta">
+              <span><span aria-hidden="true">●</span> {{ recipe.author }}</span>
+              <button type="button" class="coffee-vote" aria-label="Votar por {{ recipe.title }}" aria-pressed="false"><span aria-hidden="true">↑</span> <span data-vote-count>{{ recipe.votes }}</span></button>
+            </div>
+            <h2>{{ recipe.title }}</h2>
+            <p class="coffee-description">{{ recipe.description }}</p>
+            <details>
+              <summary>Preparación</summary>
+              <p>{{ recipe.grams }} g de café · {{ recipe.water }} ml de agua</p>
+              <p>{{ recipe.instructions }}</p>
+            </details>
+          </article>
+        {% endfor %}
+      </div>
+      <p data-empty hidden>Por aquí no salió ninguna taza. Prueba con otros filtros.</p>
+      <p class="coffee-note">Autores y votos de ejemplo. Tus votos se guardan en este navegador.</p>
+    </div>
+  </div>
+  {% unless include.offline %}
+    <section class="coffee-download" aria-labelledby="coffee-download">
+      <div>
+        <h2 id="coffee-download">Lleva el cuaderno contigo</h2>
+        <p>Descarga la app en un archivo HTML y ábrelo en tu navegador, incluso sin conexión.</p>
+        <a class="coffee-solid" href="{{ '/recetas/cuaderno.html' | relative_url }}" download="cuaderno-de-cafe.html">Descargar app</a>
+      </div>
+      <div class="coffee-phone" aria-hidden="true"><span>Cuaderno de café</span><strong>Primer sorbo</strong><span>15 g · 230 ml</span><i></i><i></i><i></i></div>
+    </section>
+  {% endunless %}
+  <dialog class="coffee-dialog" data-dialog>
+    <form method="dialog">
+      <h2>Únete al cuaderno</h2>
+      <p>Elige un nombre para este navegador.</p>
+      <label>Nombre <input name="reader" maxlength="40" required autocomplete="nickname"></label>
+      <p data-greeting hidden></p>
+      <div class="coffee-dialog-actions">
+        <button type="submit" value="cancel" formnovalidate>Volver</button>
+        <button class="coffee-solid" type="submit" value="join">Guardar</button>
+      </div>
+    </form>
+  </dialog>
+</section>
+<script>
+  {% include coffee-notebook.js %}
+</script>

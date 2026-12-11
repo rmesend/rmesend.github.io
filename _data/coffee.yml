@@ -1,0 +1,99 @@
+- id: "primer-sorbo"
+  title: "Primer sorbo"
+  author: "Ana"
+  category: "Diario"
+  orientation: "Estándar"
+  filter: "Papel"
+  votes: 84
+  description: "Una taza ligera y dulce para empezar la mañana sin prisa."
+  grams: 15
+  water: 230
+  instructions: "Muele medio. Añade el agua, revuelve una vez y deja reposar 90 segundos. Presiona despacio."
+- id: "mora-suave"
+  title: "Mora suave"
+  author: "Leo"
+  category: "Experimental"
+  orientation: "Invertida"
+  filter: "Papel"
+  votes: 63
+  description: "Una taza frutal que se abre mientras se enfría."
+  grams: 16
+  water: 210
+  instructions: "Usa molienda media y agua a 88 °C. Mezcla, espera 70 segundos, tapa, gira con cuidado y presiona."
+- id: "mediodia"
+  title: "Mediodía"
+  author: "Elena"
+  category: "Diario"
+  orientation: "Estándar"
+  filter: "Metal"
+  votes: 59
+  description: "Cuerpo redondo y una nota de cacao, sin complicaciones."
+  grams: 17
+  water: 220
+  instructions: "Vierte el agua a 91 °C, mezcla y deja reposar dos minutos. Presiona suavemente."
+- id: "hielo-tranquilo"
+  title: "Hielo tranquilo"
+  author: "Nico"
+  category: "En frío"
+  orientation: "Estándar"
+  filter: "Papel"
+  votes: 52
+  description: "Cítrica y fresca, servida directamente sobre hielo."
+  grams: 17
+  water: 145
+  instructions: "Coloca 90 g de hielo en la taza. Añade agua caliente al café, reposa 75 segundos y presiona sobre el hielo."
+- id: "luz-de-tarde"
+  title: "Luz de tarde"
+  author: "Maya"
+  category: "Diario"
+  orientation: "Invertida"
+  filter: "Metal"
+  votes: 47
+  description: "Una taza con cuerpo para acompañar una tarde lenta."
+  grams: 16
+  water: 215
+  instructions: "Vierte agua a 90 °C. Mezcla, reposa 85 segundos, tapa, gira con cuidado y presiona."
+- id: "media-luna"
+  title: "Media luna"
+  author: "Ana"
+  category: "Experimental"
+  orientation: "Estándar"
+  filter: "Papel"
+  votes: 42
+  description: "Dulzor parecido a miel y un final limpio."
+  grams: 15
+  water: 235
+  instructions: "Humedece el papel. Vierte en dos tandas iguales a 90 °C, espera dos minutos y presiona."
+- id: "sombra-fresca"
+  title: "Sombra fresca"
+  author: "Leo"
+  category: "En frío"
+  orientation: "Estándar"
+  filter: "Metal"
+  votes: 38
+  description: "Una preparación corta para servir fría con un poco de leche."
+  grams: 18
+  water: 130
+  instructions: "Prepara un concentrado con agua a 92 °C y 90 segundos de reposo. Presiona sobre hielo y añade leche al gusto."
+- id: "cacao-claro"
+  title: "Cacao claro"
+  author: "Nico"
+  category: "Diario"
+  orientation: "Estándar"
+  filter: "Papel"
+  votes: 34
+  description: "Chocolate suave y una acidez discreta."
+  grams: 16
+  water: 225
+  instructions: "Vierte agua a 89 °C. Espera 100 segundos y termina con una presión lenta."
+- id: "pausa-larga"
+  title: "Pausa larga"
+  author: "Elena"
+  category: "Experimental"
+  orientation: "Invertida"
+  filter: "Metal"
+  votes: 29
+  description: "Una taza intensa con reposo largo y final redondo."
+  grams: 17
+  water: 200
+  instructions: "Vierte agua a 87 °C. Reposa dos minutos y medio, tapa, gira con cuidado y presiona."
